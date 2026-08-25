@@ -1,5 +1,7 @@
 # @blue/dsh-image-model-router
 
+[English](README.md) · [简体中文](README.zh-CN.md)
+
 A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (dsh) plugin that routes an agent request to a **vision model** only when the user message contains an image, and keeps the **original model** otherwise.
 
 - Text-only turns keep your normal model (e.g. `deepseek-v4-pro`).
