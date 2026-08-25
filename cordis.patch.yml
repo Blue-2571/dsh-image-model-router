@@ -1,0 +1,19 @@
+# dsh-image-model-router bundle patch: insert the plugin row.
+#
+# The row is disabled by default so installing the package never silently
+# changes model routing. Enable it from the profile's own cordis.patch.yml
+# (or a --patch overlay) with the desired vision route, e.g.:
+#
+#   - id: dsh-image-model-router
+#     disabled: false
+#     config:
+#       provider: deepseek-official
+#       model: deepseek-v4-flash-vision-exp
+
+- insert:
+    - id: dsh-image-model-router
+      name: '@blue/dsh-image-model-router'
+      disabled: true
+      config:
+        provider: deepseek-official
+        model: deepseek-v4-flash-vision-exp
