@@ -27,7 +27,7 @@ Then restart the profile (`dsh web`) and hard-refresh the browser.
 ### Install from a Git checkout (development)
 
 ```bash
-git clone https://github.com/blue/dsh-image-model-router.git
+git clone https://github.com/Blue-2571/dsh-image-model-router.git
 cd dsh-image-model-router
 dsh plugin --profile web add .
 ```
